@@ -1,0 +1,14 @@
+# Raw export contains owner names, emails and phones (public, but minimized here).
+# Download it yourself: see README "Reproduce it".
+*.csv
+raw/
+
+# Working files
+answer_key/
+leave_behind/
+WORKBOOK.md
+PROJECT_GUIDE.md
+SIMPLE_PLAN.md
+PROJECT_STEP_BY_STEP.*
+.DS_Store
+~$*
